@@ -1,0 +1,5 @@
+﻿username,role,status
+alice,analyst,active
+bob,operator,active
+charlie,auditor,active
+rogue_admin,admin,active
